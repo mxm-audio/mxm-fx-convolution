@@ -10,10 +10,9 @@ legacy, wet-post and Feedback live parameters, explicit host layouts, embedded r
 bounded realtime processing, activity/tails, atomic telemetry, Init, factory content, control-map
 integration, a dynamically paged four-card editor and focused release/debug real-host proof.
 
-Product plan: `plans/plan-mxm-fx-convolution.md` in the private archive. UI brief:
-[`../../docs/briefs/mxm-fx-convolution.md`](../../docs/briefs/mxm-fx-convolution.md). The effect is
-an original implementation of public convolution practice, not a hardware or product copy. No
-existing convolver implementation or third-party response was opened or copied.
+UI brief: [`../../docs/briefs/mxm-fx-convolution.md`](../../docs/briefs/mxm-fx-convolution.md).
+The effect is an original implementation of public convolution practice, not a hardware or product
+copy. No existing convolver implementation or third-party response was opened or copied.
 
 # Ownership
 

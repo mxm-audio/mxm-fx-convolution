@@ -10,9 +10,8 @@ matrix routing, a zero-delay two-tier partitioned FIR, linear pre-delay, bounded
 the wet post-convolution EQ/modulated-delay/Width path, Mix, Revision 7's bounded
 raw-response Feedback loop and finite/infinite activity, and deterministic reset.
 
-The method and its evidence are `research:effects/convolution-reverb.md`; product architecture is
-`../../plans/plan-mxm-fx-convolution.md` (`plans/plan-mxm-fx-convolution.md` in the private archive). No existing
-convolver implementation or third-party impulse response was opened or copied.
+The method and its evidence are `research:effects/convolution-reverb.md`. No existing convolver
+implementation or third-party impulse response was opened or copied.
 
 # Ownership
 
