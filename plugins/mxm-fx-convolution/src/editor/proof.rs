@@ -262,9 +262,9 @@ fn lone_cards_never_stretch_and_the_narrow_flow_stays_inside_the_workspace() {
         }
     }
     for rect in rects {
-        assert!(rect.left() >= SPACE_5 - 0.75, "card left the workspace");
+        assert!(rect.left() >= GUTTER - 0.75, "card left the workspace");
         assert!(
-            rect.right() <= MINIMUM.0 as f32 - SPACE_5 + 0.75,
+            rect.right() <= MINIMUM.0 as f32 - GUTTER + 0.75,
             "card clipped at the narrow edge: {rect:?}"
         );
     }

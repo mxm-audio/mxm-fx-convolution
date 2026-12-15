@@ -14,7 +14,7 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 use egui::Ui;
-use mxm_ui::space::SPACE_5;
+use mxm_ui::space::GUTTER;
 use mxm_ui::theme::Tokens;
 use nice_plug::context::gui::GuiContext;
 use nice_plug::prelude::*;
@@ -28,7 +28,7 @@ use crate::{EditorTask, MxmFxConvolution};
 /// The label an edit on the panel loads under, which its status line names in words.
 pub(crate) const RESPONSE_EDIT: &str = "response change";
 
-const REFERENCE: (u32, u32) = (951, 555);
+const REFERENCE: (u32, u32) = (859, 490);
 const MINIMUM: (u32, u32) = (416, 320);
 
 pub type MxmFxConvolutionEditor = mxm_editor::Editor<MxmFxConvolutionApp>;
@@ -294,7 +294,7 @@ fn panel_with_actions(
         .frame(
             egui::Frame::new()
                 .fill(tokens.canvas)
-                .inner_margin(egui::Margin::same(SPACE_5 as i8)),
+                .inner_margin(egui::Margin::same(GUTTER as i8)),
         )
         .show(ui, |ui| {
             sections::cards(
@@ -354,7 +354,7 @@ mod tests {
 
     #[test]
     fn the_minimum_holds_the_widest_card() {
-        assert!(MINIMUM.0 as f32 >= sections::minimum_card_width() + 2.0 * SPACE_5);
+        assert!(MINIMUM.0 as f32 >= sections::minimum_card_width() + 2.0 * GUTTER);
     }
 
     #[test]

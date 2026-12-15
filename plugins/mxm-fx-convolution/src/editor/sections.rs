@@ -780,7 +780,6 @@ pub fn card(ui: &Ui, index: usize, inputs: Inputs<'_>) -> Node<Leaf> {
             };
             stack(vec![
                 knobs(ui, params, &["width", "mix"]),
-                status_leaf(Leaf::ResponseStatus),
                 reserve(
                     text(Leaf::OutputStatus, output_status(inputs).0),
                     OUTPUT_STATUSES
@@ -1156,7 +1155,7 @@ fn switching(name: &str) -> String {
 }
 
 /// Every line [`response_status_text`] can say about `response` that is known before it is said:
-/// the fixed lines and the ones naming it. What the Output and Response cards reserve (E1).
+/// the fixed lines and the ones naming it. What the Response card reserves (E1).
 fn response_statuses(response: &ResponseView) -> Vec<String> {
     vec![
         RESPONSE_LOADED.to_owned(),
